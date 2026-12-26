@@ -13,6 +13,11 @@ public class BaseTest {
 
     protected WebDriver driver;
 
+    // Allows the Extent listener to access the browser
+    public WebDriver getDriver() {
+        return driver;
+    }
+
     @Parameters("browser")
     @BeforeMethod(alwaysRun = true)
     public void setup(@Optional("chrome") String browser) {
@@ -29,6 +34,7 @@ public class BaseTest {
         driver.manage().window().maximize();
         driver.get("https://www.saucedemo.com/");
     }
+
     @AfterMethod(alwaysRun = true)
     public void tearDown() {
 

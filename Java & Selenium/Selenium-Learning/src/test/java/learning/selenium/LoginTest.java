@@ -94,5 +94,4 @@ public void verifyValidLogin() {
 
         System.out.println("Product added to cart successfully!");
     }
-
 }
